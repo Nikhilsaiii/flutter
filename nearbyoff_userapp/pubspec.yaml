@@ -1,0 +1,49 @@
+name: nearbyoff_userapp
+description: A NearbyOFF User App built with Flutter & Firebase
+publish_to: 'none' # Remove this line if you plan to publish
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.2.0
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.2.0
+
+  # Google Sign-In
+  google_sign_in: ^6.2.1
+
+  # QR Code Generator
+  qr_flutter: ^4.1.0
+  uuid: ^4.4.0
+
+  # Location & Maps
+  geolocator: ^12.0.0
+  google_maps_flutter: ^2.7.0
+
+  # State Management (Optional, for clean code later)
+  provider: ^6.1.2
+
+  # UI Helpers
+  fluttertoast: ^8.2.5
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/google_logo.png
